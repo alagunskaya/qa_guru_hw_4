@@ -1,7 +1,7 @@
 import os
 
 
-def greet_user(name):
+def hi_user(name):
     """Функция для вывода приветствия."""
     return f"Привет, {name}! Добро пожаловать в программу."
 
