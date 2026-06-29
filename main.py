@@ -1,7 +1,7 @@
 import os
 
 
-def greet_user(name):
+def welcome_user(name):
     """Функция для вывода приветствия."""
     return f"Привет, {name}! Добро пожаловать в программу."
 
@@ -17,7 +17,7 @@ def main():
 
     # Пример 1: Работа с текстом
     user_name = os.getlogin()  # Получаем имя пользователя в системе Windows/Linux
-    greeting = greet_user(user_name)
+    greeting = welcome_user(user_name)
     print(greeting)
 
     # Пример 2: Математическое вычисление с обработкой ошибок
